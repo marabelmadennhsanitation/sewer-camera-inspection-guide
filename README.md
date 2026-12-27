@@ -39,3 +39,9 @@ CCTV examination can help document accessible pipe sections when blockage return
 Service visits are arranged subject to scope, access, availability and local requirements. These materials are educational and do not replace a site inspection.
 
 تُنسّق الزيارة بعد تأكيد المنطقة ونطاق العمل وإمكانية الوصول والموعد والمتطلبات المحلية. هذا دليل توعوي وليس تشخيصًا للعقار.
+
+
+## Related published educational content | مواد توعوية منشورة ذات صلة
+
+- [Medium — لماذا يعود الانسداد بعد التنظيف ومتى نحتاج إلى فحص خطوط الصرف؟](https://medium.com/p/0dbc2211e48e)
+- [YouTube — تدفق المياه داخل فتحة الصرف: متى يلزم فحص الخط؟ (ملاحظة وليست تصوير كاميرا داخلية)](https://www.youtube.com/watch?v=hi8YHaNQIVI)
