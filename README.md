@@ -52,3 +52,5 @@ Service visits are arranged subject to scope, access, availability and local req
 روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
 
 - [Reddit — مرجع مرتبط: متى يحتاج الانسداد إلى فحص الخط أو تقييم الخزان؟](https://www.reddit.com/user/maribsanitation1/comments/1yude6d/)
+
+- [LinkedIn — فحص خطوط الصرف بالكاميرا في دبي والشارقة ورأس الخيمة: تجهيز المعاينة](https://www.linkedin.com/feed/update/urn:li:share:7541622375860105216)
