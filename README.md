@@ -45,3 +45,10 @@ Service visits are arranged subject to scope, access, availability and local req
 
 - [Medium — لماذا يعود الانسداد بعد التنظيف ومتى نحتاج إلى فحص خطوط الصرف؟](https://medium.com/p/0dbc2211e48e)
 - [YouTube — تدفق المياه داخل فتحة الصرف: متى يلزم فحص الخط؟ (ملاحظة وليست تصوير كاميرا داخلية)](https://www.youtube.com/watch?v=hi8YHaNQIVI)
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [Reddit — مرجع مرتبط: متى يحتاج الانسداد إلى فحص الخط أو تقييم الخزان؟](https://www.reddit.com/user/maribsanitation1/comments/1yude6d/)
